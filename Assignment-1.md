@@ -5,11 +5,7 @@
 
 # Output
 
-
-
-
-
-
+![image](https://user-images.githubusercontent.com/37438543/54863478-1384c180-4d84-11e9-9e56-98935521f402.png)
 
 
 # Youtube Link:
